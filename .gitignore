@@ -1,0 +1,13 @@
+
+__pycache__/
+*.pyc
+*.log
+build/
+st_ai_c/
+st_ai_bin/
+*.bin
+*.tflite
+*.onnx
+*.zip
+# Dozvoli samo dokumentaciju i skripte
+!models_release/.gitkeep
